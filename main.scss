@@ -1,0 +1,308 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #F9F8F8;
+}
+
+.container {
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.intro1 {
+    background-color: #F9F8F8;
+    padding: 10px 40px 30px 40px;
+}
+
+header {
+    position: relative;
+}
+
+.intro_logo {
+    position: absolute;
+    top: 40px;
+    left: 180px;
+}
+
+.intro {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+}
+
+ul {
+    display: flex;
+    gap: 30px;
+    list-style-type: none;
+}
+
+.intro_link {
+    text-decoration-line: none;
+    color: black;
+    font-size: 17px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.sec {
+    background-image: url(./img.svg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-color: #F9F8F8;
+    margin-bottom: 100px;
+}
+
+.small-div {
+    margin-left: 690px;
+    padding-bottom: 140px;
+}
+
+.small-div_mi {
+    font-size: 60px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-bottom: 0;
+    margin-top: 0;
+    padding-top: 140px;
+}
+
+.small-div_span {
+    color: #78C0DE;
+}
+
+.text {
+    color: #949494;
+    font-size: 12px;
+    font-family: Arial, Helvetica, sans-serif;
+    width: 420px;
+    margin-bottom: 35px;
+}
+
+.small-div_btn {
+    padding: 15px 35px;
+    background-color: #333333;
+    color: white;
+    border-radius: 4px;
+    border: none;
+}
+
+.head {
+    color: #333333;
+    font-size: 50px;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 140px;
+}
+
+.quote-img {
+    margin-left: 40px;
+}
+
+.bigger-div {
+    display: flex;
+    gap: 50px;
+}
+
+.malumot {
+    text-align: center;
+    color: #333333;
+    font-size: 18px;
+    font-weight: 700;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-bottom: 0;
+}
+
+.bigger-div_card {
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 200px;
+    padding: 20px;
+    border-radius: 5px;
+}
+
+.cards {
+    display: flex;
+    gap: 40px;
+    background-color: white;
+    padding: 25px;
+    margin-top: 30px;
+    border-radius: 5px;
+    margin-bottom: 250px;
+}
+
+.white_title {
+    color: #333333;
+    font-size: 35px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: 0;
+}
+
+.width_matn {
+    color: #949494;
+    width: 500px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.buttons_btn {
+    background-color: #FFBD54;
+    padding: 15px 40px;
+    align-items: center;
+    border: none;
+    display: flex;
+    flex-direction: row;
+    border-radius: 5px;
+    color: white;
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    gap: 3px;
+}
+
+.buttons_button {
+    background-color: #333333;
+    padding: 15px 40px;
+    align-items: center;
+    border: none;
+    display: flex;
+    flex-direction: row;
+    border-radius: 5px;
+    color: white;
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    gap: 3px;
+}
+
+.width_buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 40px;
+}
+
+.sport {
+    background-color: #78C0DE;
+    padding: 40px 0px 0px 300px;
+    position: relative;
+    margin-bottom: 100px;
+    height: 306px;
+}
+
+.veterinar_kurs {
+    color: white;
+    font-size: 45px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-bottom: 19px;
+}
+
+.veterinar_display {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.display_inp {
+    padding: 20px 130px 15px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.dog {
+    position: relative;
+    top: -150px;
+}
+
+.vet {
+    display: flex;
+}
+
+.flex_wrap {
+    background-color: white;
+    width: 300px;
+    border: 1px solid #E4E4E2;
+    border-radius: 5px;
+}
+
+.sana {
+    color: #949494;
+    margin-left: 200px;
+    margin-bottom: 0;
+}
+
+.tish {
+    margin-left: 30px;
+    width: 150px;
+    font-size: 22px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.eto {
+    margin-left: 30px;
+    color: #949494;
+    width: 250px;
+    margin-top: 0;
+}
+
+.svg {
+    margin-left: 30px;
+}
+
+.flex_wrap2 {
+    display: flex;
+    background-color: white;
+    border: 1px solid #E4E4E2;
+    width: 600px;
+    border-radius: 5px;
+    align-items: center;
+}
+
+.flex {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 100px;
+}
+
+.footer2 {
+    width: 1000px;
+    background-image: url("./feedback-bg.svg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-color: #333333;
+    padding: 0px 0px 10px 100px;
+}
+
+.foot {
+    display: flex;
+    margin-bottom: 100px;
+}
+
+.pri {
+    color: #949494;
+    font-size: 17px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    width: 380px;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.inp {
+    padding: 20px 200px 13px 20px;
+    border: none;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.inp2 {
+    padding: 20px 200px 140px 20px;
+    border: none;
+    border-radius: 5px;
+    margin-bottom: 25px;
+}
